@@ -1,0 +1,81 @@
+body {
+    background-image: url(background.jpg);
+    color: white;
+}
+.parent {
+background-color: white;
+    width: 90%;
+    height: 70vh;
+    margin: 15% auto 15%;
+    box-shadow: 3px 3px 5px gray;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+.container {
+    display: flex;
+        position: absolute;
+    width: 100%;
+    height: 70vh;
+    
+    border-radius: 10px;
+    justify-content: center;
+}
+.sedan-container {
+    background-color: #cc8f1f;
+}
+.sedan-image {
+        padding: 40px;
+}
+.sedan-paragraph {
+    padding: 0px 0px 0 25px;
+}
+.sedan-paragraph span {
+        display: block;
+    padding: 0px 0 25px 0;
+    font-size: 30px;
+    font-weight: bold;
+}
+.long-paragraph {
+    padding: 0px 50px 0 5px;
+    line-height: 27px;
+    word-spacing: 0px;
+    opacity: 0.6;
+    font-size: large;
+}
+.btn-sedan {
+    margin: 70px;
+    font-size: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 26px;
+    color: #cc8f1f;
+    border: 2px solid white;
+}
+.btn-suv {
+     margin: 70px;
+    font-size: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 26px;
+    color:  #171739;
+    border: 2px solid white;
+
+}
+.btn-luxury {
+     margin: 70px;
+    font-size: 20px;
+    width: 150px;
+    height: 50px;
+    border-radius: 26px;
+    color:  #115711;
+    border: 2px solid white;
+
+}
+
+.suv-container {
+    background: #171739;
+}
+.luxury-container {
+    background-color: #115711;
+}
